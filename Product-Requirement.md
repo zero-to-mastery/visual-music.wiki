@@ -47,13 +47,13 @@ Here is a list of feature we plan to implement throughout the lifespan of this p
 
 ### P0
 * Landing page     
-    →     carousel ?    
+    →     carousel  
       
 1. Features           
 1. About us       
-1. Contact form ?             
-1. Social media (links) ?         
-1. Login/Register/Reset password ?
+1. Contact form         
+1. Social media (links)     
+1. Login/Register/Reset password
          
 * Player page
 
