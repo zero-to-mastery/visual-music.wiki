@@ -1,1 +1,1 @@
-Welcome to the visual-music wiki!
+Welcome to the Visual Music wiki!
