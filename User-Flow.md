@@ -1,1 +1,1 @@
-![user flow](https://res.cloudinary.com/dnbqfjxke/image/upload/v1562586818/VISUAL%20MUSIC/Visual_Music_LR-Page-2.png)
+![user flow](https://res.cloudinary.com/dnbqfjxke/image/upload/v1562586993/VISUAL%20MUSIC/Visual_Music_User_Flow.png)
