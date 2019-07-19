@@ -2,7 +2,7 @@
 
 ![graphic charter colors](https://res.cloudinary.com/dnbqfjxke/image/upload/v1563540423/VISUAL%20MUSIC/2._Colors.png)
 
-![graphic charter icons](https://res.cloudinary.com/dnbqfjxke/image/upload/v1563540423/VISUAL%20MUSIC/3._Icons.png)
+![graphic charter icons](https://res.cloudinary.com/dnbqfjxke/image/upload/v1563540951/VISUAL%20MUSIC/3._Icons.png)
 
 ![graphic charter typography](https://res.cloudinary.com/dnbqfjxke/image/upload/v1563540423/VISUAL%20MUSIC/4._Typography.png)
 
