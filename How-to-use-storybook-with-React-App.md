@@ -1,0 +1,61 @@
+> Storybook runs alongside your app in development mode. It helps you build component in isolation. With storybook we will follow bottom up approach meaning we will start with component and ending with screen.
+
+## Setup Storybook
+
+1. Add storybook
+> npx -p @storybook/cli sb init
+2. Run storybook in development 
+> yarn/npm storybook
+
+## Develop application with storybook
+1. Start with creating simple component with required properties as required to build various states. For example if you are building todo app, then following will be properties for single todo component:
+    * In progress tasks (Default View)
+    * Completed task (Completed view with title will be line through)
+2. Start to develop stories for the component with naming convention as (Todo.stories.js) and develop stories for the component. 
+
+For example:
+
+//src//Todo.js
+
+import React from 'react'
+
+const Todo = ({todo: {id, todo, completed}}) => {
+      const className = completed ? 'done' : null;
+      return (
+           <div className='todo'>
+               <p className={className}>{todo}</p>
+           </div>
+      )
+}
+
+export default Todo;
+
+Then story file as:
+
+//src//Task.stories.js
+
+import React from 'react'
+import {storiesOf} from '@storybook/react'
+import {action} from '@storybook/addon-actions'
+import Todo from './Todo';
+
+export const todo = {
+id: 1, 
+title: 'Buy more milk',
+completed: false
+}
+
+export const actions = {
+   onCompleteTodo: action('onCompletedTodo'),
+   onRemoveTodo: action('onRemoveTodo')
+}
+
+//defined stories
+storiesOf('Todo', module)
+        .add('Default', () => <Task {...actions} todo={{...todo, completed: false}} />);
+        .add('Completed', () => <Task {...actions} todo={{...todo, completed: true}} />);
+}
+
+
+# For more information visit following reference site:
+> https://www.learnstorybook.com/react/en/simple-component/
