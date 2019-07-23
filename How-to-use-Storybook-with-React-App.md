@@ -16,11 +16,12 @@
 [Storybook Quick Start Guide - Setup](https://storybook.js.org/docs/guides/quick-start-guide/)                
 [Storybook for React - Setup](https://storybook.js.org/docs/guides/guide-react/)
 
-## Develop application with Storybook
+## Develop application with Storybook       
+[Todo app example](https://nilkamal-storybook.netlify.com/?path=/story/task--default)          
 1. Start with creating simple component with required properties, as required to build various states. For example, if you are building a 'Todo app', you need the two following properties for single todo component:
     * In progress tasks (default view)
     * Completed task (view when the task is completed, with a line through the title)
-2. Start to develop stories for the the component, using naming convention as `Todo.stories.js`.
+2. Start to develop stories for the the component, using naming convention as `Todo.stories.js`.                            
 
 ### For example:
 
