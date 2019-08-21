@@ -4,3 +4,4 @@
 * [Graphic Charter](https://github.com/zero-to-mastery/visual-music/wiki/Graphic-Charter)       
 * [Converting p5 functions for React](https://github.com/zero-to-mastery/visual-music/wiki/Converting-p5-functions-for-React)      
 * [How to use Storybook with React App](https://github.com/zero-to-mastery/visual-music/wiki/How-to-use-Storybook-with-React-App)
+* [Application Mock-ups](https://github.com/zero-to-mastery/visual-music/wiki/Application-Mock-ups)
