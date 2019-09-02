@@ -7,7 +7,11 @@ An app that converts your favorite music pieces into visual expressions.
 Visual Music provides the users with a real time visual transcription of an uploaded music piece.
 One of the main interests is to transcribe the emotional effects of music.              
 
-**Note:** this means that a dive into visual music theory is necessary. Understanding music theory would allow us to build features such as offering different themes, options based on notes, patterns, beats, loops, frequencies, etc. 
+**Note:** this means that a dive into visual music theory is necessary. Understanding music theory would allow us to build features such as offering different themes, options based on:
+- the notes (1. color of tone = amount of overtone, 2. frequency/pitch/hertz, 3. volume/amplitude/decibels)
+- the tone (major, minor) + the tempo / character + the measure (changes with the tempo)
+--> from the 3 components, you can specify the character of the music
+ 
 
 ### Objectives
 * creating an artistic, " painting " like, visual transcript of the music piece, scrollable when the song is over (the     data is not erased when overflowing the canvas as the song goes on)
@@ -47,7 +51,7 @@ Here is a list of feature we plan to implement throughout the lifespan of this p
 
 ### P0
 * Landing page     
-    →     carousel  
+    →     parallax effect
       
 1. Features           
 1. About us       
